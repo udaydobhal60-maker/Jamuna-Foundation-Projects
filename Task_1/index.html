@@ -1,0 +1,117 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Jane Doe — Empowerment Portfolio</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="site">
+    <header>
+      <div class="brand">
+        <div class="logo" aria-hidden="true">UD</div>
+        <div>
+          <div style="font-weight:700;">Uday Dobhal</div>
+          <div class="tagline">Empowering people through human-centered code.</div>
+        </div>
+      </div>
+
+      <nav aria-label="Main navigation">
+        <a href="#about">About</a>
+        <a href="#projects">Projects</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </header>
+
+    <main>
+      <aside>
+        <div class="card">
+          <div class="photo" role="img" aria-label="Photo of Uday Dobhal">
+            <img src="Image.jpg" alt="Uday Dobhal"/>
+          </div>
+
+          <h2>About</h2>
+          <p class="lead">I'm a developer and community organiser blending technical work with grassroots social impact...</p>
+
+          <h2>Skills</h2>
+          <div class="skills">
+            <span class="skill">HTML</span>
+            <span class="skill">CSS</span>
+            <span class="skill">JavaScript</span>
+            <span class="skill">React</span>
+            <span class="skill">Community Organising</span>
+            <span class="skill">Workshop Design</span>
+            <span class="skill">Monitoring & Evaluation</span>
+            <span class="skill">Grant Writing</span>
+          </div>
+
+          <a class="resume-btn" href="Uday Dobhal.pdf" download>Download Resume (PDF)</a>
+        </div>
+      </aside>
+
+      <section>
+        <div class="card" id="about">
+          <h2>Bio & Commitment</h2>
+          <p class="lead">Over the past 7 years I've worked with local NGOs and tech teams...</p>
+          <ul>
+            <li>Transparency & accountability in projects</li>
+            <li>Designing for accessibility (a11y)</li>
+            <li>Training and capacity-building</li>
+          </ul>
+        </div>
+
+        <div class="card" id="projects">
+          <h2>Projects</h2>
+          <div class="projects">
+            <article class="project">
+              <h3>Community Feedback Portal</h3>
+              <p>A lightweight web app for collecting feedback from residents...</p>
+            </article>
+            <article class="project">
+              <h3>Volunteer Matching Platform</h3>
+              <p>Minimal UX that connects volunteers with nearby civil society tasks...</p>
+            </article>
+            <article class="project">
+              <h3>Open Workshop Series</h3>
+              <p>A curriculum and toolkit for teaching basic web development...</p>
+            </article>
+          </div>
+        </div>
+
+        <div class="card" id="contact">
+          <h2>Contact</h2>
+          <div class="contact-row">
+            <div class="contact-item">
+              <strong>Email</strong>
+              <a href="mailto:udaydobhal@gmail.com">udaydobhal@gmail.com</a>
+            </div>
+            <div class="contact-item">
+              <strong>Phone</strong>
+              <a href="tel:+91 9970866895">+91 0987654321</a>
+            </div>
+          </div>
+          <p class="note">Prefer DM? I'm also available on X (formerly Twitter) — search udaydobhal@gmail.com.</p>
+        </div>
+      </section>
+    </main>
+
+    <footer>
+      <h2>© 2025 Uday Dobhal. All rights reserved — Proud partner of
+        <a href="https://www.jamunafoundation.com/" target="_blank" rel="noopener noreferrer"> Jamuna Foundation</a>
+       </h2>
+    </footer>
+  </div>
+
+  <script>
+    
+    let debug = false;
+    document.addEventListener('keydown', e => {
+      if (e.key === 'b') {
+        debug = !debug;
+        document.body.style.outline = debug ? '4px dashed rgba(3,102,214,0.25)' : '';
+      }
+    });
+  </script>
+</body>
+</html>
